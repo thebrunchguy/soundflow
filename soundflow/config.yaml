@@ -1,0 +1,14 @@
+actions:
+  double_snap:
+    command: "osascript -e 'tell application \"System Events\" to set isRunning to (exists process \"Notes\")' -e 'if isRunning then tell application \"Notes\" to quit' -e 'if not isRunning then tell application \"Notes\" to activate'"
+
+# Runtime settings
+sensitivity_threshold: 0.20    # amplitude gate (0..1). Use calibrate.py to tune
+confidence_threshold: 0.6      # model confidence to trigger
+block_ms: 500                  # analysis window length
+cooldown_s: 1.0                # min seconds between triggers
+hotkey: f8                     # press to toggle listening (requires pynput). e.g., "cmd+shift+l"
+notifications: true            # macOS notification on trigger/toggle
+double_snap_window_s: 0.8      # max time between two snaps to trigger
+
+

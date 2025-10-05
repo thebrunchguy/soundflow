@@ -1,0 +1,11 @@
+sounddevice
+librosa
+scikit-learn
+numpy
+PyYAML
+pyautogui
+joblib
+pynput
+streamlit
+
+
